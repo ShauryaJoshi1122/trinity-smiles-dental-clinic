@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Trinity Smiles Dental Clinic</title>
+  <meta name="description" content="Trinity Smiles Dental Clinic - General Checkups, Teeth Whitening, Root Canal Therapy, Dental Implants, Invisalign & Pediatric Dentistry. Book your appointment today.">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Trinity Smiles Dental Clinic">
+  <meta property="og:description" content="General Checkups, Teeth Whitening, Root Canal Therapy, Dental Implants, Invisalign & Pediatric Dentistry. Book your appointment today.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trinitysmiles.example.com">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509395176864-7496b3b4e3e1?w=800&h=600&fit=crop">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- TailwindCDN with Design Tokens Configuration -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#2D3748',
+          secondary: '#EDF2F7',
+          accent: '#ED8936',
+          surface: '#F8FAFC',
+          ink: '#0F172A'
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif']
+        }
+      }
+    }
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ============================= STICKY HEADER ============================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Mark + Text -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Icon -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <rect x="6" y="6" width="20" height="20" rx="4"/>
+          <circle cx="16" cy="16" r="5"/>
+          <path d="M16 2L16 6M2 16L6 16M26 16L30 16" stroke-opacity="0.6"/>
+        </svg>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight heading-font" style="color: primary;">Trinity Smiles Dental Clinic</h1>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden sm:flex items-center gap-8">
+        <a href="index.html" class="relative text-slate-600 hover:text-accent transition-colors font-medium" style="color: ink;">Home</a>
+        <a href="about.html" class="relative text-slate-600 hover:text-accent transition-colors font-medium">About</a>
+        <a href="services.html" class="relative relative text-slate-600 hover:text-accent transition-colors font-medium">Services</a>
+        <a href="reviews.html" class="relative relative text-slate-600 hover:text-accent transition-colors font-medium">Reviews</a>
+        <a href="contact.html" class="relative relative text-slate-600 hover:text-accent transition-colors font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:070464 00031" class="relative inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2 text-sm font-medium text-ink hover:bg-primary transition-all" style="color: secondary;">
+          Call Now
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.923s-1.447-1.5-3.078-1.5C15.318 15.4 13.5 16.3 13.5 18c0 1.5 1.313 2.7 2.922 3.077l9.197-2.128a5.99 5.99 0 0 0 0-3.635l-9.197-2.128z"/>
+            <path d="M2 3l6 9-5 2.118-5-2.118L2 3z"/>
+          </svg>
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center rounded-full border border-primary bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-accent transition-all" style="color: secondary;">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================= MOBILE HAMBURGER & DRAWER ============================= -->
+  <div class="mobile-drawer fixed inset-0 z-40 hidden" id="mobileDrawer">
+    <div class="flex flex-col h-full p-6 pt-20 bg-white overflow-y-auto">
+      <a href="javascript:void(0)" class="absolute top-4 right-4 text-slate-500 text-2xl hover:text-accent" id="mobileClose">×</a>
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="text-lg font-medium text-ink hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="text-lg font-medium text-ink hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="text-lg font-medium text-ink hover:text-accent transition-colors">Services</a>
+        <a href="reviews.html" class="text-lg font-medium text-ink hover:text-accent transition-colors">Reviews</a>
+        <a href="contact.html" class="text-lg font-medium text-ink hover:text-accent transition-colors">Contact</a>
+      </nav>
+      <div class="mt-auto pt-6 border-t border-slate-200/30">
+        <a href="tel:070464 00031" class="inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2 text-sm font-medium text-secondary hover:bg-primary transition-all">Call Now</a>
+        <a href="contact.html" class="inline-flex items-center rounded-full border border-primary bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-accent transition-all mt-3">Book Visit</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="mobile-menu-btn fixed bottom-6 left-6 z-50 p-2 hover:text-accent transition-colors" aria-label="Open mobile menu" id="mobileMenuBtn">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="3" y1="6" x2="21" y2="6"/>
+      <line x1="3" y1="12" x2="21" y2="12"/>
+      <line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </button>
+
+  <!-- ============================= HERO SECTION ============================= -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <!-- Hero Text -->
+        <div>
+          <p class="inline-flex items-center rounded-full border border-accent bg-accent px-3.5 py-1.5 text-xs font-medium text-accent mb-6 tracking-wider">Trusted by 326+ families</p>
+          <h1 class="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight heading-font mb-6" style="color: ink;">
+            Healthy smiles start here
+          </h1>
+          <p class="text-lg sm:text-xl text-slate-600 mb-8 max-w-lg">
+            Comprehensive dental care for the whole family. From routine checkups to transformative smile makeovers, we combine gentle expertise with modern technology to help you achieve and maintain a healthy, confident smile.
+          </p>
+          <!-- Dual CTAs -->
+          <div class="flex flex-wrap gap-4">
+            <a href="tel:070464 00031" class="inline-flex items-center rounded-full border border-primary bg-primary px-6 py-3 text-lg font-medium text-white hover:bg-accent transition-all shadow-sm">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.923s-1.447-1.5-3.078-1.5C15.318 15.4 13.5 16.3 13.5 18c0 1.5 1.313 2.7 2.922 3.077l9.197-2.128a5.99 5.99 0 0 0 0-3.635l-9.197-2.128z"/>
+                <path d="M2 3l6 9-5 2.118-5-2.118L2 3z"/>
+              </svg>
+              Call Now
+            </a>
+            <a href="contact.html" class="inline-flex items-center rounded-full border-2 border-primary px-6 py-3 text-lg font-medium text-primary hover:bg-primary/10 transition-all">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                <line x1="9" y1="9" x2="9.01" y2="9"/>
+                <line x1="15" y1="9" x2="15.01" y2="9"/>
+              </svg>
+              Book Visit
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Trust Pill -->
+        <div class="relative lg:mt-0 lg:w-1/2">
+          <div class="absolute -top-6 -right-6 lg:-right-0 lg:-top-0 flex items-center gap-3">
+            <!-- Trust Pill -->
+            <div class="inline-flex items-center rounded-full border border-slate-200 bg-surface px-4 py-2.5 text-sm font-medium text-slate-500">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+              </svg>
+              4.9★ (326 reviews)
+            </div>
+            <span class="text-sm text-slate-400">Gorwa, Vadodara</span>
+          </div>
+          <!-- Placeholder for visual - keeping it clean -->
+          <div class="h-64 md:h-80 rounded-2xl overflow-hidden bg-gradient-to-br primary/10 mt-8 lg:mt-0">
+            <!-- Inline decorative circle -->
+            <div class="absolute -inset-4 -inset-4 rounded-3xl opacity-20 bg-accent blur-lg"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= TRUST BAR ============================= -->
+  <section class="py-12 bg-secondary/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 items-center text-sm">
+        <div class="flex items-center gap-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+            <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+          </svg>
+          <span class="font-medium">4.9 ★ Google Rating</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+            <line x1="9" y1="9" x2="9.01" y2="9"/>
+            <line x1="15" y1="9" x2="15.01" y2="9"/>
+          </svg>
+          <span class="font-medium">326 Reviews</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+            <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+          </svg>
+          <span class="font-medium">Gorwa, Vadodara</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+            <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+          </svg>
+          <span class="font-medium">Quick Response</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= TOP SERVICES OVERVIEW ============================= -->
+  <section class="py-24 md:py-32" style="background: white;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold heading-font mb-4" style="color: ink;">Our Services</h2>
+        <p class="text-slate-500 max-w-2xl mx-auto">We offer comprehensive dental treatments designed to restore and enhance your natural smile.</p>
+      </div>
+      <div>
+        <!-- Services Grid - Top 4 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- General Checkups -->
+          <article class="group rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div class="p-6 flex flex-col group-hover:bg-accent/5 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center mb-4">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                  <path d="M2 17l10 5 10-5"/>
+                  <path d="M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-2xl mb-2">General Checkups</h3>
+              <p class="text-slate-500 line-clamp-2 flex-1">Comprehensive oral examinations to maintain dental health.</p>
+            </div>
+          </article>
+
+          <!-- Teeth Whitening -->
+          <article class="group rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div class="p-6 flex flex-col group-hover:bg-accent/5 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center mb-4">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="5"/>
+                  <line x1="12" y1="1" x2="12" y2="3"/>
+                  <line x1="12" y1="21" x2="12" y2="23"/>
+                  <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                  <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                  <line x1="1" y1="12" x2="3" y2="12"/>
+                  <line x1="21" y1="12" x2="23" y2="12"/>
+                  <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                  <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-2xl mb-2">Teeth Whitening</h3>
+              <p class="text-slate-500 line-clamp-2 flex-1">Professional in-office whitening for a brighter smile.</p>
+            </div>
+          </article>
+
+          <!-- Root Canal Therapy -->
+          <article class="group rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div class="p-6 flex flex-col group-hover:bg-accent/5 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center mb-4">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                  <path d="M21 15a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h11l5 5v5"/>
+                  <path d="M16 5a2 2 0 0 0-4 0v4"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-2xl mb-2">Root Canal Therapy</h3>
+              <p class="text-slate-500 line-clamp-2 flex-1">Pain-free treatment to save infected teeth.</p>
+            </div>
+          </article>
+
+          <!-- Dental Implants -->
+          <article class="group rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div class="p-6 flex flex-col group-hover:bg-accent/5 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center mb-4">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-semibold text-2xl mb-2">Dental Implants</h3>
+              <p class="text-slate-500 line-clamp-2 flex-1">Permanent tooth replacement using titanium posts.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= WHY CHOOSE US ============================= -->
+  <section class="py-24 md:py-32" style="background: white;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold heading-font mb-6" style="color: ink;">Why Choose Trinity Smiles?</h2>
+          <p class="text-slate-500 mb-8 max-w-lg">We're committed to providing exceptional dental care in a comfortable, welcoming environment. Our team combines expertise with genuine compassion to ensure every visit is positive.</p>
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center mb-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="8" y1="14" x2="8" y2="18"/>
+                  <line x1="16" y1="14" x2="16" y2="18"/>
+                  <line x1="9" y1="9" x2="9.01" y2="9"/>
+                  <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+              </div>
+              <h3 class="font-medium mb-2">Gentle Care</h3>
+              <p class="text-slate-500 text-sm">We understand dental anxiety and prioritize your comfort throughout every procedure.</p>
+            </div>
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center mb-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="1.5">
+                  <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </div>
+              <h3 class="font-medium mb-2">Advanced Technology</h3>
+              <p class="text-slate-500 text-sm">Digital imaging and modern techniques for precise, efficient treatment.</p>
+            </div>
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center mb-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="1.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-medium mb-2">Personalized Plans</h3>
+              <p class="text-slate-500 text-sm">Treatment plans tailored to your unique needs, goals, and budget.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Visual placeholder -->
+        <div class="relative lg:mt-0">
+          <div class="h-64 md:h-80 rounded-2xl overflow-hidden bg-gradient-to-br primary/5">
+            <div class="absolute -inset-4 -inset-4 rounded-3xl opacity-20 bg-accent blur-lg"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= CUSTOMER REVIEWS ============================= -->
+  <section class="py-24 md:py-32 bg-secondary/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold heading-font mb-4" style="color: ink;">What Patients Say</h2>
+        <p class="text-slate-500 max-w-2xl mx-auto">Trusted by our community for gentle, professional care</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Review Card 1 -->
+        <article class="group rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-shadow duration-300">
+          <div class="p-5">
+            <div class="flex items-center gap-3 mb-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+              </svg>
+              <div>
+                <p class="font-medium text-ink">Dr. Professional</p>
+                <p class="text-slate-400 text-sm">April 2024</p>
+              </div>
+            </div>
+            <p class="text-slate-500 line-clamp-3 mb-4">"The best dental experience I've ever had. The team is incredibly gentle and thorough. They took time to explain every step and made me feel completely at ease."</p>
+            <div class="flex items-center gap-2">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+              </svg>
+              <span class="text-accent font-medium">5/5</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review Card 2 -->
+        <article class="group rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-shadow duration-300">
+          <div class="p-5">
+            <div class="flex items-center gap-3 mb-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+              </svg>
+              <div>
+                <p class="font-medium text-ink">Sarah M.</p>
+                <p class="text-slate-400 text-sm">March 2024</p>
+              </div>
+            </div>
+            <p class="text-slate-500 line-clamp-3 mb-4">"Wisdom tooth removal was painless! I was nervous but the dentist made sure I was comfortable the whole time. Quick recovery and excellent aftercare instructions."</p>
+            <div class="flex items-center gap-2">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+              </svg>
+              <span class="text-accent font-medium">5/5</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review Card 3 -->
+        <article class="group rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-shadow duration-300">
+          <div class="p-5">
+            <div class="flex items-center gap-3 mb-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+              </svg>
+              <div>
+                <p class="font-medium text-ink">Family Clinic</p>
+                <p class="text-slate-400 text-sm">February 2024</p>
+              </div>
+            </div>
+            <p class="text-slate-500 line-clamp-3 mb-4">"Bringing our kids here has been wonderful. The pediatric dentist is patient and great with children. Our youngest now looks forward to dental visits!"</p>
+            <div class="flex items-center gap-2">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="1.5">
+                <path d="M12 2v4M12 20v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+              </svg>
+              <span class="text-accent font-medium">5/5</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= CTA BANNER ============================= -->
+  <section class="py-16 bg-primary/5 text-ink border-t border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <h2 class="text-3xl sm:text-4xl font-bold heading-font mb-4" style="color: ink;">Ready to Transform Your Smile?</h2>
+        <p class="text-slate-400 mb-8 max-w-2xl mx-auto">Join 326+ satisfied patients who trust us with their dental health. Experience gentle, comprehensive care tailored to your needs.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="tel:070464 00031" class="inline-flex items-center rounded-full border border-primary bg-primary px-8 py-3 text-lg font-medium text-white hover:bg-accent transition-all shadow-lg">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.923s-1.447-1.5-3.078-1.5C15.318 15.4 13.5 16.3 13.5 18c0 1.5 1.313 2.7 2.922 3.077l9.197-2.128a5.99 5.99 0 0 0 0-3.635l-9.197-2.128z"/>
+              <path d="M2 3l6 9-5 2.118-5-2.118L2 3z"/>
+            </svg>
+            Call Now
+          </a>
+          <a href="contact.html" class="inline-flex items-center rounded-full border-2 border-primary px-8 py-3 text-lg font-medium text-primary hover:bg-primary/10 transition-all">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+              <line x1="9" y1="9" x2="9.01" y2="9"/>
+              <line x1="15" y1="9" x2="15.01" y2="9"/>
+            </svg>
+            Book Visit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= SHARED FOOTER ============================= -->
+  <footer class="bg-primary/5 border-t border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 py-12">
+        <!-- Brand Column -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="6" y="6" width="20" height="20" rx="4"/>
+              <circle cx="16" cy="16" r="5"/>
+              <path d="M16 2L16 6M2 16L6 16M26 16L30 16" stroke-opacity="0.6"/>
+            </svg>
+            <h3 class="font-bold text-xl heading-font" style="color: ink;">Trinity Smiles Dental Clinic</h3>
+          </div>
+          <p class="text-slate-500 text-sm">Comprehensive dental care for all ages. Building healthy smiles through gentle expertise and modern technology.</p>
+          <div class="mt-6 pt-6 border-t border-slate-200/30">
+            <p class="text-slate-400 text-xs">Follow Us</p>
+            <div class="flex gap-4 mt-2">
+              <!-- Social placeholders - keep minimal since social links are empty -->
+              <a href="#" class="text-slate-400 hover:text-primary transition-colors text-sm" aria-label="Facebook">F</a>
+              <a href="#" class="text-slate-400 hover:text-primary transition-colors text-sm" aria-label="Instagram">IG</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-medium text-sm mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Address & Hours -->
+        <div>
+          <h4 class="font-medium text-sm mb-4">Location</h4>
+          <ul class="space-y-2 text-sm">
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <path d="M12 3v7m0 0v7m0-7h7m-7 0h7"/>
+              </svg>
+              <span class="text-slate-500">Second Floor, Dashama Chokdi, Trinity Complex, SF-206, Subhanpura Rd, above Manav Hospital, Ashok Vatika Society, Gorwa, Vadodara, Gujarat 390016</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M22 16.923s-1.447-1.5-3.078-1.5C15.318 15.4 13.5 16.3 13.5 18c0 1.5 1.313 2.7 2.922 3.077l9.197-2.128a5.99 5.99 0 0 0 0-3.635l-9.197-2.128z"/>
+                <path d="M2 3l6 9-5 2.118-5-2.118L2 3z"/>
+              </svg>
+              <span class="text-slate-500">070464 00031</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </script>
+              <span class="text-slate-500">Mon - Sat: By Appointment / Call for Hours</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Appointment CTA -->
+        <div>
+          <h4 class="font-medium text-sm mb-4">Book Appointment</h4>
+          <p class="text-slate-500 text-sm mb-3">Have questions? Get in touch with our friendly team.</p>
+          <a href="contact.html" class="inline-flex items-center rounded-full border border-primary bg-primary px-4 py-2.5 text-sm font-medium text-white hover:bg-accent transition-all">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.923s-1.447-1.5-3.078-1.5C15.318 15.4 13.5 16.3 13.5 18c0 1.5 1.313 2.7 2.922 3.077l9.197-2.128a5.99 5.99 0 0 0 0-3.635l-9.197-2.128z"/>
+              <path d="M2 3l6 9-5 2.118-5-2.118L2 3z"/>
+            </svg>
+            Schedule Visit
+          </a>
+        </div>
+      </div>
+      <!-- Copyright -->
+      <div class="mt-8 pt-8 border-t border-slate-200/30 text-center text-sm text-slate-400">
+        <p>&copy; 2024 Trinity Smiles Dental Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================= SCRIPTS ============================= -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileClose = document.getElementById('mobileClose');
+
+    function toggleMobileMenu() {
+      mobileDrawer.classList.toggle('hidden');
+      mobileDrawer.classList.toggle('flex');
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    mobileClose.addEventListener('click', toggleMobileMenu);
+
+    // Close mobile menu when a link is clicked
+    document.querySelectorAll('#mobileDrawer a').forEach(link => {
+      link.addEventListener('click', toggleMobileMenu);
+    });
+
+    // Intersection Observer for scroll reveal
+    document.addEventListener('DOMContentLoaded', function() {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      // Observe all sections that should reveal on scroll
+      document.querySelectorAll('section').forEach(section => {
+        section.style.opacity = '1';
+        section.style.transform = 'translateY(0)';
+        section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(section);
+      });
+    });
+  </script>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917046400031" class="fixed bottom-6 right-6 z-50 hidden" style="color: secondary;">
+    <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M17 2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3m3 0a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-3m-6 0a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h3m3 0a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-3m-6 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3m3 0a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-3"/>
+      <circle cx="9" cy="9" r="7"/>
+    </svg>
+    Message on WhatsApp
+  </a>
+
+  <script>
+    // Show WhatsApp button if digits exist (they do: 917046400031)
+    document.addEventListener('DOMContentLoaded', function() {
+      const waButton = document.querySelector('a[href*="wa.me"]');
+      if (waButton) {
+        waButton.classList.remove('hidden');
+      }
+    });
+  </script>
+
+</body>
+</html>

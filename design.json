@@ -1,0 +1,48 @@
+{
+  "niche": "dental-clinic",
+  "tone": "trustworthy, gentle, modern",
+  "tagline": "Healthy smiles start here",
+  "primary_hex": "#2D3748",
+  "secondary_hex": "#EDF2F7",
+  "accent_hex": "#ED8936",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "TS",
+  "services": [
+    {
+      "name": "General Checkups",
+      "short": "Comprehensive oral examinations to maintain dental health.",
+      "benefit": "Early detection of issues to prevent costly treatments."
+    },
+    {
+      "name": "Teeth Whitening",
+      "short": "Professional in-office whitening for a brighter smile.",
+      "benefit": "Boosted confidence with noticeably whiter teeth."
+    },
+    {
+      "name": "Root Canal Therapy",
+      "short": "Pain-free treatment to save infected teeth.",
+      "benefit": "Preserves natural teeth and relieves severe pain."
+    },
+    {
+      "name": "Dental Implants",
+      "short": "Permanent tooth replacement using titanium posts.",
+      "benefit": "Restores full chewing function and natural appearance."
+    },
+    {
+      "name": "Invisalign",
+      "short": "Clear aligners for discreet teeth straightening.",
+      "benefit": "Straightens teeth comfortably without metal braces."
+    },
+    {
+      "name": "Pediatric Dentistry",
+      "short": "Gentle dental care tailored for children.",
+      "benefit": "Establishes positive oral habits from a young age."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact & Booking | Trinity Smiles Dental Clinic</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Trinity Smiles Dental Clinic. Book an appointment, view business hours, location, and services.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Trinity Smiles Dental Clinic">
+  <meta property="og:description" content="Healthy smiles start here">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trinitysmiles.example.com/contact.html">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- TailwindCDN with shared design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#2D3748',
+          secondary: '#EDF2F7',
+          accent: '#ED8936',
+          surface: '#F8FAFC',
+          ink: '#0F172A',
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ============================ STICKY HEADER ============================ -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/60">
+    <div class="max-w-[1800px] mx-auto flex items-center justify-between px-6 py-4">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+          <path d="M2 17l10 5 10-5"/>
+          <path d="M2 12l10 5 10-5"/>
+        </svg>
+        <h1 class="text-xl font-bold text-primary">Trinity Smiles Dental Clinic</h1>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-primary font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:070464 00031" class="inline-flex items-center px-4 py-2 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">
+          <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h6a2 2 0 0 0 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 1.96 3.01 2 2 0 0 0 2 1.67h3a2 2 0 0 0 2-1.67 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 0-.7-2.81 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07 8.67A2 2 0 0 1 2 6.92v3"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 bg-accent text-white text-sm font-medium rounded-full hover:bg-accent/90 transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================ MOBILE HAMBURGER DRAWER ============================ -->
+  <div class="mobile-drawer fixed inset-0 z-40 hidden bg-white/95 backdrop-blur-sm overflow-y-auto" id="mobileDrawer">
+    <div class="flex flex-col h-full p-6 pt-16">
+      <button class="absolute top-4 left-6 text-slate-600 hover:text-primary focus:outline-none" aria-label="Close menu" onclick="toggleMobileMenu(event)">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+      <a href="index.html" class="block text-lg font-medium text-primary mb-4">Home</a>
+      <a href="about.html" class="block text-lg font-medium text-primary mb-4">About</a>
+      <a href="services.html" class="block text-lg font-medium text-primary mb-4">Services</a>
+      <a href="reviews.html" class="block text-lg font-medium text-primary mb-4">Reviews</a>
+      <a href="contact.html" class="block text-lg font-medium text-accent mb-6">Contact</a>
+      <!-- CTA in drawer -->
+      <div class="mt-8 pt-8 border-t border-slate-200/60">
+        <a href="tel:070464 00031" class="inline-block w-full text-center py-3 bg-accent text-white text-sm font-medium rounded-full hover:bg-accent/90 transition-all">
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-block w-full mt-3 py-3 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main class="pt-20 pb-32 px-6">
+
+    <!-- ============================ HERO SECTION ============================ -->
+    <section class="max-w-[1800px] mx-auto pb-12">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4">Get in Touch</h2>
+          <p class="text-slate-600 text-lg mb-6">We'd love to hear from you. Whether you're a new patient or a referring dentist, we're here to help.</p>
+          <div class="space-y-3">
+            <a href="tel:070464 00031" class="inline-flex items-center px-5 py-3 bg-accent text-white text-sm font-medium rounded-full hover:bg-accent/90 transition-all">
+              <svg class="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h6a2 2 0 0 0 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 1.96 3.01 2 2 0 0 0 2 1.67h3a2 2 0 0 0 2-1.67 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 0-.7-2.81 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07 8.67A2 2 0 0 1 2 6.92v3"/>
+              </svg>
+              Call: 070464 00031
+            </a>
+            <a href="https://wa.me/917046400031" class="inline-flex items-center px-5 py-3 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">
+              <svg class="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h6a2 2 0 0 0 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 1.96 3.01 2 2 0 0 0 2 1.67h3a2 2 0 0 0 2-1.67 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 0-.7-2.81 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07 8.67A2 2 0 0 1 2 6.92v3"/>
+              </svg>
+              WhatsApp: 917046400031
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Card -->
+        <div class="bg-surface rounded-2xl p-6 shadow-lg shadow-slate-900/5">
+          <h3 class="text-xl font-semibold text-primary mb-4">Location</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Second Floor, Dashama Chokdi, Trinity Complex, SF-206, Subhanpura Rd, above Manav Hospital, Ashok Vatika Society, Gorwa, Vadodara, Gujarat 390016
+          </p>
+          <div class="mt-4 pt-4 border-t border-slate-200/60">
+            <p class="text-slate-500 text-xs">Mon - Sat: By Appointment / Call for Hours</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ QUICK ACTION CARDS ============================ -->
+    <section class="max-w-[1800px] mx-auto pb-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+        <!-- Click-to-call Card -->
+        <div class="bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 border border-slate-200/60">
+          <div class="flex items-center justify-between mb-3">
+            <svg class="w-5 h-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h6a2 2 0 0 0 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 1.96 3.01 2 2 0 0 0 2 1.67h3a2 2 0 0 0 2-1.67 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 0-.7-2.81 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07 8.67A2 2 0 0 1 2 6.92v3"/>
+            </svg>
+            <span class="text-xs text-slate-400">Click-to-Call</span>
+          </div>
+          <h4 class="text-sm font-medium text-primary mb-1">Call Us Directly</h4>
+          <p class="text-slate-500 text-xs">070464 00031</p>
+          <a href="tel:070464 00031" class="mt-3 inline-block text-accent text-xs font-medium hover:underline">Dial</a>
+        </div>
+
+        <!-- WhatsApp Card -->
+        <div class="bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 border border-slate-200/60">
+          <div class="flex items-center justify-between mb-3">
+            <svg class="w-5 h-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h6a2 2 0 0 0 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 1.96 3.01 2 2 0 0 0 2 1.67h3a2 2 0 0 0 2-1.67 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 0-.7-2.81 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07 8.67A2 2 0 0 1 2 6.92v3"/>
+            </svg>
+            <span class="text-xs text-slate-400">WhatsApp</span>
+          </div>
+          <h4 class="text-sm font-medium text-primary mb-1">Message Us</h4>
+          <p class="text-slate-500 text-xs">917046400031</p>
+          <a href="https://wa.me/917046400031" class="mt-3 inline-block text-accent text-xs font-medium hover:underline">Chat on WhatsApp</a>
+        </div>
+
+        <!-- Hours Card -->
+        <div class="bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 border border-slate-200/60">
+          <div class="flex items-center justify-between mb-3">
+            <svg class="w-5 h-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <span class="text-xs text-slate-400">Hours</span>
+          </div>
+          <h4 class="text-sm font-medium text-primary mb-1">Business Hours</h4>
+          <p class="text-slate-500 text-xs">Mon - Sat: By Appointment / Call for Hours</p>
+        </div>
+      </div>
+
+      <!-- Address Card (full width) -->
+      <div class="mt-6 bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 border border-slate-200/60">
+        <div class="flex items-center justify-between mb-2">
+          <svg class="w-5 h-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <path d="M21 10l-2-2m-2-2l2-2m-9 8l2 2m-2-2l2 2m0 0l-6-6m6 6l6 6"/>
+          </svg>
+          <span class="text-xs text-slate-400">Address</span>
+        </div>
+        <p class="text-slate-600 text-sm leading-relaxed">Second Floor, Dashama Chokdi, Trinity Complex, SF-206, Subhanpura Rd, above Manav Hospital, Ashok Vatika Society, Gorwa, Vadodara, Gujarat 390016</p>
+      </div>
+    </section>
+
+    <!-- ============================ GOOGLE MAPS ============================ -->
+    <section class="max-w-[1800px] mx-auto pb-12">
+      <div class="rounded-2xl overflow-hidden shadow-lg shadow-slate-900/5">
+        <!-- Embedded Google Maps iframe -->
+        <iframe
+          class="w-full h-[450] sm:h-[500] lg:h-[550]"
+          src="https://maps.google.com/maps?q=Trinity%20Smiles%20Dental%20Clinic%20Second%20Floor%2C%20Dashama%20Chokdi%2C%20Trinity%20Complex%2C%20SF-206%2C%20Subhanpura%20Rd%2C%20above%20Manav%20Hospital%2C%20Ashok%20Vatika%20Society%2C%20Gorwa%2C%20Vadodara%2C%20Gujarat%20390016&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <!-- Direct Open in Google Maps link -->
+        <div class="p-4 bg-primary/5 text-center">
+          <a href="https://www.google.com/maps/place/Trinity+Smiles+Dental+Clinic/data!3m1!4b1!1m2!1m1!1s0x395fc8ea81c84f21:0xa9b68ce19d1e242a" target="_blank" rel="noopener" class="text-accent text-sm font-medium hover:underline">
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ BOOKING / INQUIRY FORM ============================ -->
+    <section class="max-w-[1800px] mx-auto pb-12">
+      <div class="bg-white rounded-2xl p-8 md:p-10 shadow-lg shadow-slate-900/5 border border-slate-200/60">
+        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6">Book an Appointment</h2>
+        <p class="text-slate-600 text-lg mb-8">Select your service, preferred date & time, and we'll get back to you shortly.</p>
+
+        <form id="bookingForm" novalidate>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label for="fullName" class="block text-sm font-medium text-slate-700 mb-2">Full Name</label>
+              <input type="text" id="fullName" name="fullName" required
+                class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-accent focus:outline-none transition-colors"
+                placeholder="Enter your full name">
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-medium text-slate-700 mb-2">Phone Number</label>
+              <input type="tel" id="phone" name="phone"
+                class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-accent focus:outline-none transition-colors"
+                placeholder="Enter phone number">
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label for="service" class="block text-sm font-medium text-slate-700 mb-2">Service Required</label>
+            <select id="service" name="service" required
+              class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-accent focus:outline-none transition-colors appearance-none bg-white cursor-pointer">
+              <option value="" disabled selected>Select a service</option>
+              <!-- Populated via JS -->
+            </select>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label for="preferredDate" class="block text-sm font-medium text-slate-700 mb-2">Preferred Date</label>
+              <input type="date" id="preferredDate" name="preferredDate"
+                class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-accent focus:outline-none transition-colors">
+            </div>
+            <div>
+              <label for="preferredTime" class="block text-sm font-medium text-slate-700 mb-2">Preferred Time</label>
+              <input type="time" id="preferredTime" name="preferredTime"
+                class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-accent focus:outline-none transition-colors">
+            </div>
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-medium text-slate-700 mb-2">Message / Special Requests</label>
+            <textarea id="message" name="message" rows="3"
+              class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-accent focus:outline-none resize-none transition-colors"
+              placeholder="Any special requests or questions..."></textarea>
+          </div>
+
+          <button type="submit"
+            class="w-full py-4 bg-accent text-white text-lg font-medium rounded-full hover:bg-accent/90 transition-all shadow-lg shadow-slate-900/5">
+            Submit Booking Request
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================ IDENTICAL FOOTER ============================ -->
+  <footer class="bg-primary/5 border-t border-slate-200/60 py-12">
+    <div class="max-w-[1800px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+      <!-- Brand & Summary -->
+      <div class="col-span-1 md:col-span-2">
+        <div class="flex items-center gap-2 mb-4">
+          <svg class="w-8 h-8 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+          <span class="text-primary font-bold text-sm">Trinity Smiles Dental Clinic</span>
+        </div>
+        <p class="text-slate-500 text-sm leading-relaxed">
+          Comprehensive dental care with a gentle touch. We're dedicated to helping you achieve and maintain a healthy, beautiful smile.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <nav class="col-span-1">
+        <h5 class="text-slate-600 text-sm font-medium mb-3">Quick Links</h5>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="text-slate-500 text-sm hover:text-primary transition-colars">Home</a></li>
+          <li><a href="about.html" class="text-slate-500 text-sm hover:text-primary transition-colars">About</a></li>
+          <li><a href="services.html" class="text-slate-500 text-sm hover:text-primary transition-colars">Services</a></li>
+          <li><a href="reviews.html" class="text-slate-500 text-sm hover:text-primary transition-colars">Reviews</a></li>
+          <li><a href="contact.html" class="text-slate-500 text-sm hover:text-primary transition-colars">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Address -->
+      <div class="col-span-1">
+        <h5 class="text-slate-600 text-sm font-medium mb-3">Address</h5>
+        <p class="text-slate-500 text-sm leading-relaxed">
+          Second Floor, Dashama Chokdi, Trinity Complex, SF-206, Subhanpura Rd, above Manav Hospital, Ashok Vatika Society, Gorwa, Vadodara, Gujarat 390016
+        </p>
+      </div>
+
+      <!-- Phone & Hours -->
+      <div class="col-span-1">
+        <h5 class="text-slate-600 text-sm font-medium mb-3">Contact</h5>
+        <p class="text-slate-500 text-sm">
+          <a href="tel:070464 00031" class="text-slate-500 hover:text-accent transition-colors">070464 00031</a>
+        </p>
+        <p class="text-slate-500 text-sm mt-2">
+          <a href="https://wa.me/917046400031" class="text-slate-500 hover:text-accent transition-colors">WhatsApp: 917046400031</a>
+        </p>
+        <p class="text-slate-500 text-sm mt-2">
+          Mon - Sat: By Appointment / Call for Hours
+        </p>
+      </div>
+
+      <!-- Social (empty but structured) -->
+      <div class="col-span-1">
+        <h5 class="text-slate-600 text-sm font-medium mb-3">Follow Us</h5>
+        <p class="text-slate-500 text-sm">No social links configured</p>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="mt-10 pt-10 border-t border-slate-200/60 text-center text-slate-400 text-sm">
+      <p>&copy; 2024 Trinity Smiles Dental Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============================ BOTTOM SCRIPTS ============================ -->
+  <script>
+    // Mobile menu toggle
+    function toggleMobileMenu(event) {
+      const drawer = document.getElementById('mobileDrawer');
+      const isVisible = drawer.classList.contains('hidden');
+      drawer.classList.toggle('hidden', !isVisible);
+      if (!isVisible) {
+        drawer.style.maxHeight = drawer.scrollHeight + 'px';
+      } else {
+        drawer.style.maxHeight = '0';
+      }
+    }
+
+    // Close mobile drawer on link click
+    document.querySelectorAll('#mobileDrawer a').forEach(link => {
+      link.addEventListener('click', () => {
+        const drawer = document.getElementById('mobileDrawer');
+        drawer.classList.add('hidden');
+        drawer.style.maxHeight = '0';
+      });
+    });
+  </script>
+
+  <script>
+    // Form submission handling
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const fullName = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const preferredDate = document.getElementById('preferredDate').value.trim();
+      const preferredTime = document.getElementById('preferredTime').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      // Basic validation
+      if (!fullName || !phone || !service || !preferredDate || !preferredTime) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+
+      // Build WhatsApp message text
+      const waText = `Hi Trinity Smiles, I'd like to book an appointment.\nName: ${fullName}\nPhone: ${phone}\nService: ${service}\nPreferred Date: ${preferredDate}\nPreferred Time: ${preferredTime}\nMessage: ${message || ''}`;
+
+      // If phone_norm exists (we have the digits), open WhatsApp AND show confirmation
+      // Here we simulate the phone_norm check - since phone digits exist, we open WhatsApp
+      const phoneNorm = '917046400031'; // extracted from business facts
+      if (phoneNorm) {
+        window.open(`https://wa.me/${phoneNorm}?text=${encodeURIComponent(waText)}`, '_blank');
+      }
+
+      // Show inline confirmation box
+      showConfirmation('Appointment request submitted successfully! Our team will contact you shortly.');
+    });
+
+    function showConfirmation(msg) {
+      // Remove any existing confirmation
+      const existing = document.querySelector('.inline-confirmation');
+      if (existing) existing.remove();
+
+      const confirmBox = document.createElement('div');
+      confirmBox.className = 'inline-confirmation fixed top-20 left-1/2 -translate-x-1/2 bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 border border-slate-200/60 max-w-md z-50';
+      confirmBox.innerHTML = `
+        <div class="flex items-start">
+          <svg class="w-6 h-6 text-accent flex-shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14 9 11.01"/>
+          </svg>
+          <div class="ml-4 flex-1">
+            <p class="text-slate-600 font-medium">${msg}</p>
+          </div>
+        </div>
+      `;
+      document.body.appendChild(confirmBox);
+
+      // Auto-remove after 5 seconds
+      setTimeout(() => {
+        confirmBox.remove();
+      }, 5000);
+    }
+  </script>
+
+  <script>
+    // IntersectionObserver for scroll reveal - elements stay visible if already in viewport
+    document.addEventListener('DOMContentLoaded', function() {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      // Reveal elements that have the reveal class
+      document.querySelectorAll('.reveal').forEach(el => {
+        // Initially set to visible by default (no opacity: 0 trap)
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+  </script>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917046400031" class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-accent text-white rounded-full shadow-lg shadow-slate-900/5 hover:bg-accent/90 transition-all" aria-label="WhatsApp">
+    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h6a2 2 0 0 0 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 0 1.96 3.01 2 2 0 0 0 2 1.67h3a2 2 0 0 0 2-1.67 12.84 12.84 0 0 0 .7-2.81 2 2 0 0 0-.7-2.81 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07 8.67A2 2 0 0 1 2 6.92v3"/>
+    </svg>
+  </a>
+
+</body>
+</html>
